@@ -11,6 +11,9 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - Release archives no longer contain the absolute paths of the machine that built
   them (`strip -S` before signing), and `make verify-release` refuses an
   archive that does.
+- The bundled `sensor-lens` CLI is v0.1.2, built with Go 1.27.5 (it was
+  v0.1.1). The one inside v0.1.6 was built with Go 1.27.4, whose standard
+  library has GO-2026-7038, GO-2026-7049, GO-2026-7051 and GO-2026-7052.
 
 ## [0.1.6] - 2026-11-14
 
